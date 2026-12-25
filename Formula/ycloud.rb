@@ -5,29 +5,29 @@
 class Ycloud < Formula
   desc "Console-oriented YCloud CLI using browser grant authentication"
   homepage "https://www.ycloud.com"
-  version "0.7.0"
+  version "0.7.1"
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@ycloud-ai/console-cli-darwin-arm64/-/console-cli-darwin-arm64-0.7.0.tgz"
-      sha256 "e76274e14c97a2f80227de1483e915f040af8f77eac62a90884fcfcc280aa8d0"
+      url "https://registry.npmjs.org/@ycloud-ai/console-cli-darwin-arm64/-/console-cli-darwin-arm64-0.7.1.tgz"
+      sha256 "e389d2d619d31b7fda828e5f1b662890adea65273ef13ee68077b95c790ab051"
     end
 
     on_intel do
-      url "https://registry.npmjs.org/@ycloud-ai/console-cli-darwin-x64/-/console-cli-darwin-x64-0.7.0.tgz"
-      sha256 "01afaa7c80b4ac46544e88f84753bad5f226b5c6717d43e0279a11915d913cc8"
+      url "https://registry.npmjs.org/@ycloud-ai/console-cli-darwin-x64/-/console-cli-darwin-x64-0.7.1.tgz"
+      sha256 "4ad857d51c0f17c68056f3f2f7e9ce350886464a6d09702c2e190604711bd383"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@ycloud-ai/console-cli-linux-arm64/-/console-cli-linux-arm64-0.7.0.tgz"
-      sha256 "5123b4511d24793c714a3ab3c8814384b4ebecfb6a52c74050eadd648cfb8d85"
+      url "https://registry.npmjs.org/@ycloud-ai/console-cli-linux-arm64/-/console-cli-linux-arm64-0.7.1.tgz"
+      sha256 "efd93754000840a21e3b8093f7e773d8d847f6a8ec0f6868f6e8703bfd61e28a"
     end
 
     on_intel do
-      url "https://registry.npmjs.org/@ycloud-ai/console-cli-linux-x64/-/console-cli-linux-x64-0.7.0.tgz"
-      sha256 "3fe6626bcf91d180819de93cbbccb79c5450835f79d4feecff6eca13f23ed2e5"
+      url "https://registry.npmjs.org/@ycloud-ai/console-cli-linux-x64/-/console-cli-linux-x64-0.7.1.tgz"
+      sha256 "1356f6b5962447a708d34957d3655c9f01a53f2d7838b29c94cc8717d961c879"
     end
   end
 
